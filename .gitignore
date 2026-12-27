@@ -1,0 +1,15 @@
+/local/
+/artifacts/
+**/bin/
+**/obj/
+.vs/
+*.user
+*.gguf
+*.safetensors
+*.db
+*.db-*
+*.sqlite*
+.env
+.env.*
+*.pfx
+*.key
